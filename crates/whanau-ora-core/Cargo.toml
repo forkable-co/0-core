@@ -1,0 +1,23 @@
+[package]
+name = "whanau-ora-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure Whānau Ora planning domain: the Case aggregate and its funding/assessment rules, the LLM-suggestion allowlist, and the versioned reporting catalog with validation and XLSX export. Persistence-free and platform-free — bring your own storage adapter."
+readme = "README.md"
+keywords = ["domain", "whanau-ora", "health", "social-services"]
+categories = ["data-structures"]
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+time = { workspace = true }
+thiserror = { workspace = true }
+
+[lints]
+workspace = true

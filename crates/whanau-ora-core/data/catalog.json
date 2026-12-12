@@ -1,0 +1,1965 @@
+{
+  "version": "2026-March-v3.3/guide-2026-08-31",
+  "domains": [
+    "Self-managing and empowered leaders",
+    "Leading healthy lifestyles",
+    "Participating fully in society",
+    "Confidently participating in Te Ao Māori",
+    "Economically secure and successfully involved in wealth creation",
+    "Cohesive, resilient and nurturing",
+    "Responsible stewards of their living and natural environments"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "domain": 1,
+      "text": "1. My whānau is able to build the skills to support ourselves. For example, we have a good understanding of what we need to succeed, and we know where to access support to help us succeed."
+    },
+    {
+      "id": 2,
+      "domain": 1,
+      "text": "2. My whānau provides support to our wider community, our hapū, iwi, marae, clubs, religious organisations, and/or other groups we connect with."
+    },
+    {
+      "id": 3,
+      "domain": 2,
+      "text": "3. My whānau has established ways to improve our taha tinana (physical), taha hinengaro (mental), taha wairua (spiritual), and/or taha whānau (family) wellbeing."
+    },
+    {
+      "id": 4,
+      "domain": 2,
+      "text": "4. My whānau believes we can manage our wellbeing in taha tinana (physical), taha hinengaro (mental), taha wairua (spiritual), and/or taha whānau (family)."
+    },
+    {
+      "id": 5,
+      "domain": 3,
+      "text": "5. My whānau is involved in local organisations such as schools, iwi, hapū, marae, clubs, religious organisations, and/or other groups we connect with."
+    },
+    {
+      "id": 6,
+      "domain": 3,
+      "text": "6. My whānau stays connected (either in person or digitally) with our community, neighbourhood, and/or wider whānau."
+    },
+    {
+      "id": 7,
+      "domain": 4,
+      "text": "7. My whānau connects with our whakapapa (genealogy), iwi, hapū, and/or other ao Māori group, or our cultural identity, including language, traditions, and practices that reflect who we are, at a pace that feels right for us."
+    },
+    {
+      "id": 8,
+      "domain": 4,
+      "text": "8. My whānau connects with other generations, younger and older."
+    },
+    {
+      "id": 9,
+      "domain": 5,
+      "text": "9. My whānau is managing our finances in a way that works for us, covering essentials such as accommodation, food, and clothing."
+    },
+    {
+      "id": 10,
+      "domain": 5,
+      "text": "10. My whānau builds ways to set aside money when we can, so we can be more financially secure in the future."
+    },
+    {
+      "id": 11,
+      "domain": 6,
+      "text": "11. My whānau builds safe and caring environments for current and future generations. For example, our household has become smoke-free, we take our children to our local parents' group, and/or we support our tamariki to get to school."
+    },
+    {
+      "id": 12,
+      "domain": 6,
+      "text": "12. My whānau builds strong and supportive relationships with people we choose to connect with."
+    },
+    {
+      "id": 13,
+      "domain": 7,
+      "text": "13. My whānau adjusts and adapts our living environment to support our wellbeing (whether we own a home, rent it, or have other living arrangements)."
+    },
+    {
+      "id": 14,
+      "domain": 7,
+      "text": "14. My whānau is involved in protecting the whenua we connect to, including knowing how to advocate for its care and preservation, and/or using our whenua to produce kai."
+    }
+  ],
+  "reports": [
+    {
+      "name": "Nav Info Report",
+      "fields": [
+        {
+          "name": "nav_name",
+          "description": "Kaitūwhana Given Name",
+          "instructions": "The First Name of the Kaitūwhana",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "nav_surname",
+          "description": "Kaitūwhana Family Name",
+          "instructions": "The Surname of the Kaitūwhana",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "nav_dob",
+          "description": "Kaitūwhana Date of Birth",
+          "instructions": "The Date of Birth of the Kaitūwhana (the year, month and day a person was born)",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "nav_gender",
+          "description": "Kaitūwhana Gender",
+          "instructions": "The gender of the Kaitūwhana as self-identified by the Kaitūwhana\n  \n Note: if nav_gender is not supplied, THEN nav_sex is mandatory",
+          "type": "String",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "guide_values": "1 = Male/Tāne;\n2 = Female/Wahine;\n3 = Another gender / He ira kē anō;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "ethnicity",
+          "description": "Ethnicity",
+          "instructions": "Ethnicity of Kaitūwhana using Stats NZ ethnicities to level 4.",
+          "type": "String",
+          "options": [
+            "European nfd",
+            "New Zealand European",
+            "British nfd",
+            "Celtic nfd",
+            "Channel Islander",
+            "Cornish",
+            "English",
+            "Irish",
+            "Manx",
+            "Scottish",
+            "Welsh",
+            "British nec",
+            "Dutch",
+            "Greek",
+            "Polish",
+            "South Slav nfd",
+            "Croatian",
+            "Dalmatian",
+            "Macedonian",
+            "Serbian",
+            "Slovenian",
+            "Bosnian",
+            "South Slav nec",
+            "Italian",
+            "German",
+            "Australian",
+            "Albanian",
+            "Armenian",
+            "Austrian",
+            "Belgian",
+            "Bulgarian",
+            "Belorussian",
+            "Cypriot nfd",
+            "Czech",
+            "Danish",
+            "Estonian",
+            "Finnish",
+            "Flemish",
+            "French",
+            "Hungarian",
+            "Icelandic",
+            "Latvian",
+            "Lithuanian",
+            "Maltese",
+            "Norwegian",
+            "Portuguese",
+            "Romanian",
+            "Gypsy",
+            "Russian",
+            "Slavic",
+            "Slovak",
+            "Spanish",
+            "Swedish",
+            "Swiss",
+            "Ukrainian",
+            "American",
+            "Canadian",
+            "New Caledonian",
+            "South African European",
+            "Afrikaner",
+            "Zimbabwean European",
+            "European nec",
+            "Māori",
+            "Pacific Peoples nfd",
+            "Samoan",
+            "Cook Islands Maori",
+            "Tongan",
+            "Niuean",
+            "Tokelauan",
+            "Fijian",
+            "Indigenous Australian",
+            "Hawaiian",
+            "Kiribati",
+            "Nauruan",
+            "Papua New Guinean",
+            "Pitcairn Islander",
+            "Rotuman",
+            "Tahitian",
+            "Solomon Islander",
+            "Tuvaluan",
+            "Ni Vanuatu",
+            "Pacific Peoples nec",
+            "Asian nfd",
+            "Southeast Asian nfd",
+            "Filipino",
+            "Cambodian",
+            "Vietnamese",
+            "Burmese",
+            "Indonesian",
+            "Lao",
+            "Malay",
+            "Thai",
+            "Karen",
+            "Chin",
+            "Southeast Asian nec",
+            "Chinese nfd",
+            "Hong Kong Chinese",
+            "Cambodian Chinese",
+            "Malaysian Chinese",
+            "Singaporean Chinese",
+            "Vietnamese Chinese",
+            "Taiwanese",
+            "Chinese nec",
+            "Indian nfd",
+            "Bengali",
+            "Fijian Indian",
+            "Indian Tamil",
+            "Punjabi",
+            "Sikh",
+            "Anglo Indian",
+            "Malaysian Indian",
+            "South African Indian",
+            "Indian nec",
+            "Sri Lankan nfd",
+            "Sinhalese",
+            "Sri Lankan Tamil",
+            "Sri Lankan nec",
+            "Japanese",
+            "Korean",
+            "Afghani",
+            "Bangladeshi",
+            "Nepalese",
+            "Pakistani",
+            "Tibetan",
+            "Eurasian",
+            "Bhutanese",
+            "Maldivian",
+            "Mongolian",
+            "Asian nec",
+            "Middle Eastern nfd",
+            "Algerian",
+            "Arab",
+            "Assyrian",
+            "Egyptian",
+            "Iranian/Persian",
+            "Iraqi",
+            "Israeli/Jewish",
+            "Jordanian",
+            "Kurd",
+            "Lebanese",
+            "Moroccan",
+            "Palestinian",
+            "Syrian",
+            "Turkish",
+            "Middle Eastern nec",
+            "Latin American nfd",
+            "Argentinian",
+            "Bolivian",
+            "Brazilian",
+            "Chilean",
+            "Colombian",
+            "Ecuadorian",
+            "Mexican",
+            "Peruvian",
+            "Puerto Rican",
+            "Uruguayan",
+            "Venezuelan",
+            "Latin American nec",
+            "African nfd",
+            "Jamaican",
+            "Kenyan",
+            "Nigerian",
+            "African American",
+            "Caribbean",
+            "Somali",
+            "Eritrean",
+            "Ethiopian",
+            "Ghanaian",
+            "Burundian",
+            "Congolese",
+            "Sudanese",
+            "Zambian",
+            "Other Zimbabwean",
+            "African nec",
+            "Indigenous American",
+            "Mauritian",
+            "Seychellois",
+            "Other South African",
+            "New Zealander",
+            "Other Ethnicity nec",
+            "Don’t Know",
+            "Refused to Answer",
+            "Repeated Value",
+            "Response Unidentifiable",
+            "Response Outside Scope",
+            "Not Stated"
+          ],
+          "guide_values": "Stats NZ classification levels 1 - 4",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "WO_dip_cert",
+          "description": "Whānau Ora diploma / certificate",
+          "instructions": "Navigator with whānau ora diploma or certificate",
+          "type": "String",
+          "options": [
+            "Held",
+            "Not held"
+          ],
+          "guide_values": "Held;\nNot held;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "reg_status",
+          "description": "Professional registration status for Kaitūwhana",
+          "instructions": "Professional registration of each Kaitūwhana\n Note: Other Registered = Registered professional in a non-social work area",
+          "type": "String",
+          "options": [
+            "Unregistered",
+            "RegisteredSocialWorker",
+            "OtherRegistered"
+          ],
+          "guide_values": "Unregistered;\nRegisteredSocialWorker;\nOtherRegistered;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "exp_category_1",
+          "description": "Experience Category 1",
+          "instructions": "Years of experience as:\n  Registered or registerable social workers in frontline practice",
+          "type": "String",
+          "options": [
+            "0",
+            "<2",
+            "2-5",
+            "5-10",
+            ">10"
+          ],
+          "guide_values": "0;\n<2;\n2-5;\n5-10;\n>10;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "exp_category_2",
+          "description": "Experience Category 2",
+          "instructions": "Years of experience as:\n  Registered professional in social work roles\n  \n Registered professionals includes:\n  Health Practitioners Competence Assurance Act\n  Teaching Council\n  DAPAANZ (Addiction Practitioners)\n  NZ Association of Counsellors",
+          "type": "String",
+          "options": [
+            "0",
+            "<2",
+            "2-5",
+            "5-10",
+            ">10"
+          ],
+          "guide_values": "0;\n<2;\n2-5;\n5-10;\n>10;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "exp_category_3",
+          "description": "Experience Category 3",
+          "instructions": "Years of experience as:\n  Non-registered professional undertaking work substantially similar to social work",
+          "type": "String",
+          "options": [
+            "0",
+            "<2",
+            "2-5",
+            "5-10",
+            ">10"
+          ],
+          "guide_values": "0;\n<2;\n2-5;\n5-10;\n>10;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "exp_category_4",
+          "description": "Experience Category 4",
+          "instructions": "Years of experience as:\n  Registered social worker OR registered professionals leading practice of a team undertaking social work",
+          "type": "String",
+          "options": [
+            "0",
+            "<2",
+            "2-5",
+            "5-10",
+            ">10"
+          ],
+          "guide_values": "0;\n<2;\n2-5;\n5-10;\n>10;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "qual_type",
+          "description": "Top qualification",
+          "instructions": "Top qualification relevant to navigator services held:\n  Certificates (Levels 1-4): Typically 1 year of full-time study, covering foundational skills.\n  Diplomas (Levels 5-6): Generally require 2 years of full-time study, focusing on technical or professional skills.\n  Bachelor’s Degrees (Level 7): The standard undergraduate degree, usually 3 years of study.\n  Graduate Certificates/Diplomas (Level 7): Taken after a bachelor's degree to specialize in a new area.\n  Postgraduate Certificates/Diplomas (Level 8): Higher-level study following a bachelor's degree.\n  Bachelor Honours Degrees (Level 8): Advanced study following a bachelor's degree.\n  Master’s Degrees (Level 9): In-depth postgraduate research or coursework.\n  Doctoral Degrees (Level 10): Highest qualification, typically a PhD.",
+          "type": "String",
+          "options": [
+            "none",
+            "level 1-4",
+            "level 5-6",
+            "level 7",
+            "level 8",
+            "level 9",
+            "level 10"
+          ],
+          "guide_values": "None (NoQual);\nLevel 1-4 (Cert);\nLevel 5-6 (Diploma);\nLevel 7 (BachDegreeOther);\nLevel 8 (HonsOrPostGradDipCert);\nLevel 9 (MastersDeg);\nLevel 10 (DoctorateDeg);",
+          "mapping_status": "confirm output code: template and guide differ"
+        },
+        {
+          "name": "qual_name",
+          "description": "Top qualification Name",
+          "instructions": "Name of the highest qualification relevant to Kaitūwhana services held",
+          "type": "Text",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "contract_type",
+          "description": "Employment agreement",
+          "instructions": "The employment type of the Kaitūwhana",
+          "type": "String",
+          "options": [
+            "Permanent",
+            "Contract",
+            "FixedTerm",
+            "Casual"
+          ],
+          "guide_values": "Permanent;\nContract;\nFixedTerm;\nCasual;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "nav_start_date",
+          "description": "Employment Start Date",
+          "instructions": "The date the employee began working with the provider to deliver Kaitūwhana Services",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "nav_end_date",
+          "description": "Employment End Date",
+          "instructions": "Final Day of Employment (End Date):\n  This field should only be completed if the Kaitūwhana is no longer employed with the provider.\n  \n Do not enter a future date.\n  Leave this field blank if the navigator is still actively employed.",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        }
+      ]
+    },
+    {
+      "name": "Nav Finance Report",
+      "fields": [
+        {
+          "name": "nav_name",
+          "description": "Kaitūwhana Given Name",
+          "instructions": "The First Name of the Kaitūwhana",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "nav_surname",
+          "description": "Kaitūwhana Family Name",
+          "instructions": "The Surname of the Kaitūwhana",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "nav_salary_step",
+          "description": "Kaitūwhana Salary Scale",
+          "instructions": "The Provider must pay Kaitūwhana rates that align with the Kaitūwhana Salary Scale. This field captures the Kaitūwhana’s salary step, recorded against the gross salary scale (Steps 1–13).\n  Kaitūwhana salary is determined as an annual amount for a 40-hour working week for 52.143 weeks/year (FTE). The salary amount, is that paid to the Kaitūwhana and does not include any expenses that are included in the overhead payment.",
+          "type": "String",
+          "options": [
+            "step1",
+            "step2",
+            "step3",
+            "step4",
+            "step5",
+            "step6",
+            "step7",
+            "step8",
+            "step9",
+            "step10",
+            "step11",
+            "step12",
+            "step13"
+          ],
+          "guide_values": "Step 1-$ 60,400\nStep 2-$ 64,000\nStep 3-$ 67,500\nStep 4-$ 71,000\nStep 5-$ 74,500\nStep 6-$ 78,000\nStep 7-$ 82,000\nStep 8-$ 86,000\nStep 9-$ 90,000\nStep 10-$ 94,000\nStep 11-$ 98,000\nStep 12-$102,000\nStep 13-$106,000",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "month",
+          "description": "Month in a calendar year",
+          "instructions": "Month that the Kaitūwhana’s recorded salary step applies. The salary step may remain unchanged across the reporting period; however, a separate row must be completed for each month, regardless of whether the salary step has changed.",
+          "type": "String",
+          "options": [
+            "jan",
+            "feb",
+            "mar",
+            "apr",
+            "may",
+            "jun",
+            "jul",
+            "aug",
+            "sep",
+            "oct",
+            "nov",
+            "dec"
+          ],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "nav_FTE",
+          "description": "Kaitūwhana",
+          "instructions": "Hours worked is based on FTE (Full-time Equivalent). A Kaitūwhana working 40 hrs per week and employed for the full month is considered 1.0 FTE. Note: Paid leave e.g. Public holidays, sick / bereavement leave, annual leave is a paid day.",
+          "type": "String",
+          "options": [],
+          "guide_values": "0.25 FTE = 10 hours\n0.5 FTE = 20 hours\n0.75 FTE = 30 hours\n1 FTE = 40 hours",
+          "mapping_status": "matched"
+        }
+      ]
+    },
+    {
+      "name": "Individual Report",
+      "fields": [
+        {
+          "name": "client_id",
+          "description": "Client ID",
+          "instructions": "The internal Client ID generated by the provider",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_name",
+          "description": "Person Given Name",
+          "instructions": "The First Name of the client",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_surname",
+          "description": "Person Family Name",
+          "instructions": "The Surname of the client",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_dob",
+          "description": "Person Date of Birth",
+          "instructions": "The Date of Birth of the client (the year, month and day a person was born)",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_gender",
+          "description": "Person Gender",
+          "instructions": "The gender of the person as self-identified by the person. \n\nNote: if client_gender is not supplied, THEN client_sex is mandatory",
+          "type": "String",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "guide_values": "1 = Male/Tāne;\n2 = Female/Wahine;\n3 = Another gender / He ira kē anō;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_ethnicity",
+          "description": "Person Ethnicity",
+          "instructions": "Ethnicity of Individual using Stats NZ ethnicities to level 4.",
+          "type": "String",
+          "options": [
+            "European nfd",
+            "New Zealand European",
+            "British nfd",
+            "Celtic nfd",
+            "Channel Islander",
+            "Cornish",
+            "English",
+            "Irish",
+            "Manx",
+            "Scottish",
+            "Welsh",
+            "British nec",
+            "Dutch",
+            "Greek",
+            "Polish",
+            "South Slav nfd",
+            "Croatian",
+            "Dalmatian",
+            "Macedonian",
+            "Serbian",
+            "Slovenian",
+            "Bosnian",
+            "South Slav nec",
+            "Italian",
+            "German",
+            "Australian",
+            "Albanian",
+            "Armenian",
+            "Austrian",
+            "Belgian",
+            "Bulgarian",
+            "Belorussian",
+            "Cypriot nfd",
+            "Czech",
+            "Danish",
+            "Estonian",
+            "Finnish",
+            "Flemish",
+            "French",
+            "Hungarian",
+            "Icelandic",
+            "Latvian",
+            "Lithuanian",
+            "Maltese",
+            "Norwegian",
+            "Portuguese",
+            "Romanian",
+            "Gypsy",
+            "Russian",
+            "Slavic",
+            "Slovak",
+            "Spanish",
+            "Swedish",
+            "Swiss",
+            "Ukrainian",
+            "American",
+            "Canadian",
+            "New Caledonian",
+            "South African European",
+            "Afrikaner",
+            "Zimbabwean European",
+            "European nec",
+            "Māori",
+            "Pacific Peoples nfd",
+            "Samoan",
+            "Cook Islands Maori",
+            "Tongan",
+            "Niuean",
+            "Tokelauan",
+            "Fijian",
+            "Indigenous Australian",
+            "Hawaiian",
+            "Kiribati",
+            "Nauruan",
+            "Papua New Guinean",
+            "Pitcairn Islander",
+            "Rotuman",
+            "Tahitian",
+            "Solomon Islander",
+            "Tuvaluan",
+            "Ni Vanuatu",
+            "Pacific Peoples nec",
+            "Asian nfd",
+            "Southeast Asian nfd",
+            "Filipino",
+            "Cambodian",
+            "Vietnamese",
+            "Burmese",
+            "Indonesian",
+            "Lao",
+            "Malay",
+            "Thai",
+            "Karen",
+            "Chin",
+            "Southeast Asian nec",
+            "Chinese nfd",
+            "Hong Kong Chinese",
+            "Cambodian Chinese",
+            "Malaysian Chinese",
+            "Singaporean Chinese",
+            "Vietnamese Chinese",
+            "Taiwanese",
+            "Chinese nec",
+            "Indian nfd",
+            "Bengali",
+            "Fijian Indian",
+            "Indian Tamil",
+            "Punjabi",
+            "Sikh",
+            "Anglo Indian",
+            "Malaysian Indian",
+            "South African Indian",
+            "Indian nec",
+            "Sri Lankan nfd",
+            "Sinhalese",
+            "Sri Lankan Tamil",
+            "Sri Lankan nec",
+            "Japanese",
+            "Korean",
+            "Afghani",
+            "Bangladeshi",
+            "Nepalese",
+            "Pakistani",
+            "Tibetan",
+            "Eurasian",
+            "Bhutanese",
+            "Maldivian",
+            "Mongolian",
+            "Asian nec",
+            "Middle Eastern nfd",
+            "Algerian",
+            "Arab",
+            "Assyrian",
+            "Egyptian",
+            "Iranian/Persian",
+            "Iraqi",
+            "Israeli/Jewish",
+            "Jordanian",
+            "Kurd",
+            "Lebanese",
+            "Moroccan",
+            "Palestinian",
+            "Syrian",
+            "Turkish",
+            "Middle Eastern nec",
+            "Latin American nfd",
+            "Argentinian",
+            "Bolivian",
+            "Brazilian",
+            "Chilean",
+            "Colombian",
+            "Ecuadorian",
+            "Mexican",
+            "Peruvian",
+            "Puerto Rican",
+            "Uruguayan",
+            "Venezuelan",
+            "Latin American nec",
+            "African nfd",
+            "Jamaican",
+            "Kenyan",
+            "Nigerian",
+            "African American",
+            "Caribbean",
+            "Somali",
+            "Eritrean",
+            "Ethiopian",
+            "Ghanaian",
+            "Burundian",
+            "Congolese",
+            "Sudanese",
+            "Zambian",
+            "Other Zimbabwean",
+            "African nec",
+            "Indigenous American",
+            "Mauritian",
+            "Seychellois",
+            "Other South African",
+            "New Zealander",
+            "Other Ethnicity nec",
+            "Don’t Know",
+            "Refused to Answer",
+            "Repeated Value",
+            "Response Unidentifiable",
+            "Response Outside Scope",
+            "Not Stated"
+          ],
+          "guide_values": "Stats NZ classification levels 1 - 4",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "address_line_1",
+          "description": "Person address",
+          "instructions": "The first line of the person’s residential address. This is the street address including building number and/or name. Also includes flat or apartment unit numbers if appropriate.",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "address_line_2",
+          "description": "Person address (2)",
+          "instructions": "The second line, if appropriate, of the person’s residential address.",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "suburb",
+          "description": "Person Suburb",
+          "instructions": "The Suburb of the residential address.",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "city",
+          "description": "Person City",
+          "instructions": "The Town or City of the residential address.",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "postal_code",
+          "description": "Person Postcode",
+          "instructions": "The Post Code of the residential address.",
+          "type": "Integer",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "whanau_id",
+          "description": "Whānau ID",
+          "instructions": "A group ID to link members of the same Whānau. A single person counts as a ‘whānau’ in Whānau Ora",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "nav_name",
+          "description": "Kaitūwhana Given Name",
+          "instructions": "The First Name of the Key Worker / Kaitūwhana assigned to work with the person accessing Whānau Ora Services",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "nav_surname",
+          "description": "Kaitūwhana Family Name",
+          "instructions": "The Surname of the Key Worker / Kaitūwhana assigned to work with the person accessing Whānau Ora Services",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "engage_date",
+          "description": "Engaged date",
+          "instructions": "The internal referral received date is to be used as the 'start date' for engagement",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "active_status",
+          "description": "Active Status",
+          "instructions": "Outcome of inbound referral to Kaitūwhana services",
+          "type": "String",
+          "options": [
+            "waitlist",
+            "active",
+            "exited",
+            "nonenrolled"
+          ],
+          "guide_values": "waitlist;\nactive;\nexited;\nnonenrolled;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "status_reason_exited",
+          "description": "Status Reason Exited",
+          "instructions": "Only complete if Active Status is exited. If whānau member chooses to exit the Whānau Ora services.",
+          "type": "String",
+          "options": [
+            "unreachable",
+            "completed",
+            "moved away",
+            "withdrawn"
+          ],
+          "guide_values": "Exit reasons: Unreachable; Completed; MovedAway; Withdrawn;",
+          "mapping_status": "confirm output code: template and guide differ"
+        },
+        {
+          "name": "status_reason_non-enrolled",
+          "description": "Status Reason Non-Enrolled",
+          "instructions": "Only complete if Active Status is non-enrolled. If whānau member chooses not to be supported by a Kaitūwhana they should be non-enrolled from Whānau Ora services.",
+          "type": "String",
+          "options": [
+            "declined by whānau",
+            "unreachable",
+            "moved away",
+            "privacy concerns",
+            "declined by service provider"
+          ],
+          "guide_values": "Non-enrolled reasons: Declined; nonenrolledUnreachable; nonenrolledMovedAway; nonenrolledPrivacy; nonenrolledDeclinedProvider;",
+          "mapping_status": "confirm output code: template and guide differ"
+        },
+        {
+          "name": "svc_start_date",
+          "description": "Navigator Service Start Date \n\nLeave blank if active status is nonenrolled or waitlist",
+          "instructions": "The date that the Kaitūwhana was assigned to work with the client. \nIf no date, default to zero or leave blank",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "svc_end_date",
+          "description": "Navigator Service End Date \n\nLeave blank if still in service",
+          "instructions": "The date the client exited the Whānau Ora service. \nIf no date, default to zero or leave blank",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "WO_plan",
+          "description": "Whānau Ora Plan",
+          "instructions": "Individuals who are enrolled (active) with a Whānau Ora plan in place. Answer is 'yes' or 'no'",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "outcome_self_managing",
+          "description": "Outcome domain 1",
+          "instructions": "Whether the person is working towards this Whānau Ora outcome domain? Answer is 'yes' or 'no'",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "outcome_healthy_lifestyle",
+          "description": "Outcome domain 2",
+          "instructions": "Whether the person is working towards this Whānau Ora outcome domain? Answer is 'yes' or 'no'",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "outcome_social_participation",
+          "description": "Outcome domain 3",
+          "instructions": "Whether the person is working towards this Whānau Ora outcome domain? Answer is 'yes' or 'no'",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "outcome_te_ao_maori_participation",
+          "description": "Outcome domain 4",
+          "instructions": "Whether the person is working towards this Whānau Ora outcome domain? Answer is 'yes' or 'no'",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "outcome_economic_security",
+          "description": "Outcome domain 5",
+          "instructions": "Whether the person is working towards this Whānau Ora outcome domain? Answer is 'yes' or 'no'",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "outcome_resilience_cohesion",
+          "description": "Outcome domain 6",
+          "instructions": "Whether the person is working towards this Whānau Ora outcome domain? Answer is 'yes' or 'no'",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "outcome_stewardship",
+          "description": "Outcome domain 7",
+          "instructions": "Whether the person is working towards this Whānau Ora outcome domain? Answer is 'yes' or 'no'",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        }
+      ]
+    },
+    {
+      "name": "Progression Report",
+      "fields": [
+        {
+          "name": "client_id",
+          "description": "Client ID",
+          "instructions": "The internal Client ID generated by the provider",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "whanau_id",
+          "description": "Whānau ID",
+          "instructions": "A group ID to link members of the same Whānau.  A single person counts as a ‘whānau’ in Whānau Ora",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "onboard_date",
+          "description": "Onboarding Date",
+          "instructions": "The date at onboarding when whānau identified their target level and current level for each Outcome reflected in their whānau plan",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "assess_date",
+          "description": "Assessment Date",
+          "instructions": "The date that the whānau most recently self-assessed their score against the indicators\n  \n Assessments of progress must be made at least every 6 months",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "offboard_date",
+          "description": "Offboarding Date\n  \n Leave blank if still in service",
+          "instructions": "The date when the whānau exited from Whānau Ora service. \n\nIf no date, default to zero or leave blank",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "indicator",
+          "description": "Client Goal Indicator",
+          "instructions": "Identify the specific indicator that relates to the client onboarding, current, or aspirational goals. Refer to the Progression Framework Guidance for more information.\n  Record one row for each indicator the client is either actively working on or aspires to work on in the future.\n  \n Mapping as follows:\n  indicator1 = Self-managing whānau\n  indicator2 = Empowered Leaders\n  indicator3 = Improving Wellbeing\n  indicator4 = Whānau Health\n  indicator5 = Community Engagement\n  indicator6 = Whānau and community connectedness\n  indicator7 = Te Ao Māori\n  indicator8 = Generational Connection\n  indicator9 = Financial Security\n  indicator10 = Wealth Creation\n  indicator11 = Safe and nurturing environments\n  indicator12 = Whānau Relationships\n  indicator13 = Living Environment\n  indicator14 = Te Taiao",
+          "type": "String",
+          "options": [
+            "indicator1",
+            "indicator2",
+            "indicator3",
+            "indicator4",
+            "indicator5",
+            "indicator6",
+            "indicator7",
+            "indicator8",
+            "indicator9",
+            "indicator10",
+            "indicator11",
+            "indicator12",
+            "indicator13",
+            "indicator14"
+          ],
+          "guide_values": "indicator1;\nindicator2;\nindicator3;\nindicator4;\nindicator5;\nindicator6;\nindicator7;\nindicator8;\nindicator9;\nindicator10;\nindicator11;\nindicator12;\nindicator13;\nindicator14;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "onbrd_score",
+          "description": "Onboarding Assessment",
+          "instructions": "For each indicator the client has selected to work towards, record the level they assessed themselves to be at during onboarding. Refer to the Progression Framework Guidance for more information.\n  \n Assessment Scale:\n  1 = Aspiring\n  2 = Growing\n  3 = Strengthening\n  4 = Thriving",
+          "type": "Integer",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "guide_values": "1;\n2;\n3;\n4;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "curr_score",
+          "description": "Current Assessment",
+          "instructions": "The current state of each indicator the client has selected to work towards. Refer to the Progression Framework Guidance for more information.\n  This will be the as of the most recent self-assessment.\n  \n Assessment Scale:\n  1 = Aspiring\n  2 = Growing\n  3 = Strengthening\n  4 = Thriving",
+          "type": "Integer",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "guide_values": "1;\n2;\n3;\n4;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "aim_score",
+          "description": "Aiming (future goal)",
+          "instructions": "For each indicator the client has selected to work towards, record the level they hope to reach within five years. Refer to the Progression Framework Guidance for more information.\n  \n Assessment Scale:\n  1 = Aspiring\n  2 = Growing\n  3 = Strengthening\n  4 = Thriving",
+          "type": "Integer",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "guide_values": "1;\n2;\n3;\n4;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "offbrd_score",
+          "description": "Offboarding Assessment",
+          "instructions": "For each indicator the client selected to work towards, record the level they assessed themselves to be at when exiting the service. Refer to the Progression Framework Guidance for more information.\n  \n Assessment Scale:\n  1 = Aspiring\n  2 = Growing\n  3 = Strengthening\n  4 = Thriving",
+          "type": "Integer",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "guide_values": "1;\n2;\n3;\n4;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "progression_comment",
+          "description": "Commentary",
+          "instructions": "Commentary on Whānau Ora Progression this period. Client perspective of the Outcomes resulting from the Whānau Ora Services they have received.",
+          "type": "Text",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        }
+      ]
+    },
+    {
+      "name": "Referral Report",
+      "fields": [
+        {
+          "name": "client_id",
+          "description": "Client ID",
+          "instructions": "The internal Client ID generated by the provider",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_name",
+          "description": "Person Given Name",
+          "instructions": "The First Name of the client",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_surname",
+          "description": "Person Family Name",
+          "instructions": "The Surname of the client",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_dob",
+          "description": "Person Date of Birth",
+          "instructions": "The Date of Birth of the client (the year, month and day a person was born)",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "whanau_id",
+          "description": "Whānau ID",
+          "instructions": "A group ID to link members of the same Whānau.  A single person counts as a ‘whānau’ in Whānau Ora",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "out_referral_date",
+          "description": "Outbound Referral date",
+          "instructions": "The date the individual was referred out to a service (by a Kaitūwhana)\n  \n Note: If the individual was referred to more than one type of service, record each referral as a separate entry (i.e., use a separate line for each service type and its corresponding referral date).",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "service_type",
+          "description": "Service Type",
+          "instructions": "Provide a high-level description of the type of service the individual was referred to.\n  Each service should be matched to the most appropriate category from the list below.\n  \n Service Types:\n  Physical health\n  Mental health, wellbeing & self-care\n  Personal and whānau safety\n  Financial resilience\n  Employment\n  Education and skills training\n  Basic necessities\n  Housing\n  Cultural wellbeing and connection\n  Community participation and networks\n  Family functioning\n  Age-appropriate development",
+          "type": "String",
+          "options": [
+            "physicalHealth",
+            "mentalHealth",
+            "personalWhānauSafety",
+            "financialResilience",
+            "employment",
+            "educationSkills",
+            "basicNecessities",
+            "housing",
+            "culturalWellbeing",
+            "communityParticipation",
+            "familyFunctioning",
+            "ageAppropriateDev"
+          ],
+          "guide_values": "physicalHealth;\nmentalHealth;\npersonalWhānauSafety;\nfinancialResilience;\nemployment;\neducationSkills;\nbasicNecessities;\nhousing;\nculturalWellbeing;\ncommunityParticipation;\nfamilyFunctioning;\nageAppropriateDev;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "provider_type",
+          "description": "Provider Type",
+          "instructions": "The type of provider the individual was referred to (for outbound referrals).\n  This could be an internal provider, a government service, or another type of provider not specifically listed.\n  \n Provider type: \nInternal - A service within the same organisation\n  Government - A public sector or government agency\n  Other - Any other provider not covered above",
+          "type": "String",
+          "options": [
+            "Internal",
+            "Government",
+            "Other"
+          ],
+          "guide_values": "Internal;\nGovernment;\nOther;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "modality",
+          "description": "Service Delivery Modality",
+          "instructions": "Specify the channel through which the outbound service referral will be delivered. We want to understand whether Kaitūwhana are limited by a lack of local services, and whether accessibility is an issue. For example:\n  • If many whānau need health support but all referrals are online, that suggests there may not be local health services available. That gives us evidence to raise this with government agencies.\n  • If referrals are mostly to fixed local services, that sugests services exist locally but transport or accessibility may still be barriers.\n  \n Kaitūwhana usually know what type of service they are referring someone to. For example, whether it’s:\n  • In-Person Fixed - An in-person service at a fixed location (like a clinic or office),\n  • In-Person Mobile - A mobile service where someone comes to the whānau, or\n  • Online - An online/telehealth service.\n  \n The difference between In-Person Fixed and Mobile services can sometimes be harder to record. For example:\n  • Sending someone to a budgeting session held at an office = fixed location.\n  • Arranging for someone to come and work with the whānau on a budgeting plan = mobile service.\n  \n If Kaitūwhana aren’t always sure whether the modality is fixed or mobile, even just distinguishing between:\n  • Local service with a local physical office, and\n  • Online or national provider with no local presence or office.\n  would still give us useful information.",
+          "type": "String",
+          "options": [
+            "online",
+            "inPersonFixed",
+            "inPersonMobile"
+          ],
+          "guide_values": "Modalities:\nOnline - Includes services delivered via phone or internet\nIn person - Fixed - Face-to-face services delivered at a fixed provider location\nIn person - Mobile - Face-to-face services delivered offsite (e.g. when the navigator meets the individual away from the provider’s address)",
+          "mapping_status": "matched"
+        }
+      ]
+    },
+    {
+      "name": "OWI-WPS Report",
+      "fields": [
+        {
+          "name": "client_id",
+          "description": "Client ID",
+          "instructions": "The internal Client ID generated by the provider",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_name",
+          "description": "Person Given Name",
+          "instructions": "The First Name of the client",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_surname",
+          "description": "Person Family Name",
+          "instructions": "The Surname of the client",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "whanau_id",
+          "description": "Whānau ID",
+          "instructions": "A group ID to link members of the same Whānau.  A single person counts as a ‘whānau’ in Whānau Ora",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "month",
+          "description": "Month in a calendar year",
+          "instructions": "Month being reported. A separate row must be completed for each month if the funding is being allocated to support the client or whānau for more than one month.",
+          "type": "String",
+          "options": [
+            "jan",
+            "feb",
+            "mar",
+            "apr",
+            "may",
+            "jun",
+            "jul",
+            "aug",
+            "sep",
+            "oct",
+            "nov",
+            "dec"
+          ],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "owi_support_category",
+          "description": "Initiative Name",
+          "instructions": "Enter the name of the OWI \nOptions:\n  Travel\n  Health and Education\n  Household Living costs\n  Capital Assets and Goods\n  Community\n  Other",
+          "type": "String",
+          "options": [
+            "Travel",
+            "Health and Education",
+            "Household Living costs",
+            "Capital Assets and Goods",
+            "Community",
+            "Other"
+          ],
+          "guide_values": "Travel;\nHealth and Education;\nHousehold Living costs;\nCapital Assets and Goods;\nCommunity;\nOther;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "owi_description",
+          "description": "Initiative Description",
+          "instructions": "Enter the specific name of the OWI \n(e.g. \"Rent\", \"Utilities\")",
+          "type": "Text",
+          "options": [],
+          "guide_values": "Description;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "amount",
+          "description": "Amount",
+          "instructions": "Gross amount paid towards Initiative",
+          "type": "Currency (NZD)",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        }
+      ]
+    },
+    {
+      "name": "Areas of Need Report",
+      "fields": [
+        {
+          "name": "client_id",
+          "description": "Client ID",
+          "instructions": "The internal Client ID generated by the provider",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_name",
+          "description": "Person Given Name",
+          "instructions": "The First Name of the client",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_surname",
+          "description": "Person Family Name",
+          "instructions": "The Surname of the client",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "client_dob",
+          "description": "Person Date of Birth",
+          "instructions": "The Date of Birth of the client (the year, month and day a person was born)",
+          "type": "Date",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "whanau_id",
+          "description": "Whānau ID",
+          "instructions": "A group ID to link members of the same Whānau.  A single person counts as a ‘whānau’ in Whānau Ora",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "deprivation_need",
+          "description": "Deprivation",
+          "instructions": "Refer to Eligibility Criteria. When deciding if Kaitūwhana services are the right service for referred whānau, 10 areas of need categories are used to identify which area of need the whānau have, and the relevant issues they experience in the area of need. Select Yes or No for each area of need.",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "abuse_protection_need",
+          "description": "Abuse/protection history (cohesive, resilient, and nurturing)",
+          "instructions": "Refer to Eligibility Criteria. When deciding if Kaitūwhana services are the right service for referred whānau, 10 areas of need categories are used to identify which area of need the whānau have, and the relevant issues they experience in the area of need. Select Yes or No for each area of need.",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "financial_need",
+          "description": "Financial difficulties (economically secure)",
+          "instructions": "Refer to Eligibility Criteria. When deciding if Kaitūwhana services are the right service for referred whānau, 10 areas of need categories are used to identify which area of need the whānau have, and the relevant issues they experience in the area of need. Select Yes or No for each area of need.",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "relationship_need",
+          "description": "Relationship challenges (cohesive, resilient, and nurturing)",
+          "instructions": "Refer to Eligibility Criteria. When deciding if Kaitūwhana services are the right service for referred whānau, 10 areas of need categories are used to identify which area of need the whānau have, and the relevant issues they experience in the area of need. Select Yes or No for each area of need.",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "mental_health_need",
+          "description": "Mental health issues (living healthy lifestyles)",
+          "instructions": "Refer to Eligibility Criteria. When deciding if Kaitūwhana services are the right service for referred whānau, 10 areas of need categories are used to identify which area of need the whānau have, and the relevant issues they experience in the area of need. Select Yes or No for each area of need.",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "health_need",
+          "description": "Health issues (living healthy lifestyles)",
+          "instructions": "Refer to Eligibility Criteria. When deciding if Kaitūwhana services are the right service for referred whānau, 10 areas of need categories are used to identify which area of need the whānau have, and the relevant issues they experience in the area of need. Select Yes or No for each area of need.",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "addiction_need",
+          "description": "Addiction issues (living healthy lifestyles)",
+          "instructions": "Refer to Eligibility Criteria. When deciding if Kaitūwhana services are the right service for referred whānau, 10 areas of need categories are used to identify which area of need the whānau have, and the relevant issues they experience in the area of need. Select Yes or No for each area of need.",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "participation_need",
+          "description": "Participation in community (participating in Te Ao Māori)",
+          "instructions": "Refer to Eligibility Criteria. When deciding if Kaitūwhana services are the right service for referred whānau, 10 areas of need categories are used to identify which area of need the whānau have, and the relevant issues they experience in the area of need. Select Yes or No for each area of need.",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "parenting_need",
+          "description": "Parenting, child health & development issues (cohesive, resilient, and nurturing)",
+          "instructions": "Refer to Eligibility Criteria. When deciding if Kaitūwhana services are the right service for referred whānau, 10 areas of need categories are used to identify which area of need the whānau have, and the relevant issues they experience in the area of need. Select Yes or No for each area of need.",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        },
+        {
+          "name": "criminal_justice_need",
+          "description": "Interaction with criminal justice system (cohesive, resilient, and nurturing)",
+          "instructions": "Refer to Eligibility Criteria. When deciding if Kaitūwhana services are the right service for referred whānau, 10 areas of need categories are used to identify which area of need the whānau have, and the relevant issues they experience in the area of need. Select Yes or No for each area of need.",
+          "type": "Boolean",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "guide_values": "yes;\nno;",
+          "mapping_status": "matched"
+        }
+      ]
+    },
+    {
+      "name": "Progression Comment Report",
+      "fields": [
+        {
+          "name": "ds_data_supplier",
+          "description": "ds_data_supplier",
+          "instructions": "",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "confirm definition"
+        },
+        {
+          "name": "ds_data_set",
+          "description": "ds_data_set",
+          "instructions": "",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "confirm definition"
+        },
+        {
+          "name": "ds_version",
+          "description": "ds_version",
+          "instructions": "",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "confirm definition"
+        },
+        {
+          "name": "ds_xfer_id",
+          "description": "ds_xfer_id",
+          "instructions": "",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "confirm definition"
+        },
+        {
+          "name": "ds_xfer_time",
+          "description": "ds_xfer_time",
+          "instructions": "",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "confirm definition"
+        },
+        {
+          "name": "ds_period",
+          "description": "ds_period",
+          "instructions": "",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "confirm definition"
+        },
+        {
+          "name": "ds_provider",
+          "description": "ds_provider",
+          "instructions": "",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "confirm definition"
+        },
+        {
+          "name": "comment",
+          "description": "comment",
+          "instructions": "",
+          "type": "String",
+          "options": [],
+          "guide_values": "",
+          "mapping_status": "confirm definition"
+        }
+      ]
+    }
+  ],
+  "reference": {
+    "Gender": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Ethnic": [
+      "European nfd",
+      "New Zealand European",
+      "British nfd",
+      "Celtic nfd",
+      "Channel Islander",
+      "Cornish",
+      "English",
+      "Irish",
+      "Manx",
+      "Scottish",
+      "Welsh",
+      "British nec",
+      "Dutch",
+      "Greek",
+      "Polish",
+      "South Slav nfd",
+      "Croatian",
+      "Dalmatian",
+      "Macedonian",
+      "Serbian",
+      "Slovenian",
+      "Bosnian",
+      "South Slav nec",
+      "Italian",
+      "German",
+      "Australian",
+      "Albanian",
+      "Armenian",
+      "Austrian",
+      "Belgian",
+      "Bulgarian",
+      "Belorussian",
+      "Cypriot nfd",
+      "Czech",
+      "Danish",
+      "Estonian",
+      "Finnish",
+      "Flemish",
+      "French",
+      "Hungarian",
+      "Icelandic",
+      "Latvian",
+      "Lithuanian",
+      "Maltese",
+      "Norwegian",
+      "Portuguese",
+      "Romanian",
+      "Gypsy",
+      "Russian",
+      "Slavic",
+      "Slovak",
+      "Spanish",
+      "Swedish",
+      "Swiss",
+      "Ukrainian",
+      "American",
+      "Canadian",
+      "New Caledonian",
+      "South African European",
+      "Afrikaner",
+      "Zimbabwean European",
+      "European nec",
+      "Māori",
+      "Pacific Peoples nfd",
+      "Samoan",
+      "Cook Islands Maori",
+      "Tongan",
+      "Niuean",
+      "Tokelauan",
+      "Fijian",
+      "Indigenous Australian",
+      "Hawaiian",
+      "Kiribati",
+      "Nauruan",
+      "Papua New Guinean",
+      "Pitcairn Islander",
+      "Rotuman",
+      "Tahitian",
+      "Solomon Islander",
+      "Tuvaluan",
+      "Ni Vanuatu",
+      "Pacific Peoples nec",
+      "Asian nfd",
+      "Southeast Asian nfd",
+      "Filipino",
+      "Cambodian",
+      "Vietnamese",
+      "Burmese",
+      "Indonesian",
+      "Lao",
+      "Malay",
+      "Thai",
+      "Karen",
+      "Chin",
+      "Southeast Asian nec",
+      "Chinese nfd",
+      "Hong Kong Chinese",
+      "Cambodian Chinese",
+      "Malaysian Chinese",
+      "Singaporean Chinese",
+      "Vietnamese Chinese",
+      "Taiwanese",
+      "Chinese nec",
+      "Indian nfd",
+      "Bengali",
+      "Fijian Indian",
+      "Indian Tamil",
+      "Punjabi",
+      "Sikh",
+      "Anglo Indian",
+      "Malaysian Indian",
+      "South African Indian",
+      "Indian nec",
+      "Sri Lankan nfd",
+      "Sinhalese",
+      "Sri Lankan Tamil",
+      "Sri Lankan nec",
+      "Japanese",
+      "Korean",
+      "Afghani",
+      "Bangladeshi",
+      "Nepalese",
+      "Pakistani",
+      "Tibetan",
+      "Eurasian",
+      "Bhutanese",
+      "Maldivian",
+      "Mongolian",
+      "Asian nec",
+      "Middle Eastern nfd",
+      "Algerian",
+      "Arab",
+      "Assyrian",
+      "Egyptian",
+      "Iranian/Persian",
+      "Iraqi",
+      "Israeli/Jewish",
+      "Jordanian",
+      "Kurd",
+      "Lebanese",
+      "Moroccan",
+      "Palestinian",
+      "Syrian",
+      "Turkish",
+      "Middle Eastern nec",
+      "Latin American nfd",
+      "Argentinian",
+      "Bolivian",
+      "Brazilian",
+      "Chilean",
+      "Colombian",
+      "Ecuadorian",
+      "Mexican",
+      "Peruvian",
+      "Puerto Rican",
+      "Uruguayan",
+      "Venezuelan",
+      "Latin American nec",
+      "African nfd",
+      "Jamaican",
+      "Kenyan",
+      "Nigerian",
+      "African American",
+      "Caribbean",
+      "Somali",
+      "Eritrean",
+      "Ethiopian",
+      "Ghanaian",
+      "Burundian",
+      "Congolese",
+      "Sudanese",
+      "Zambian",
+      "Other Zimbabwean",
+      "African nec",
+      "Indigenous American",
+      "Mauritian",
+      "Seychellois",
+      "Other South African",
+      "New Zealander",
+      "Other Ethnicity nec",
+      "Don’t Know",
+      "Refused to Answer",
+      "Repeated Value",
+      "Response Unidentifiable",
+      "Response Outside Scope",
+      "Not Stated"
+    ],
+    "WO_Dip_Cert": [
+      "Held",
+      "Not held"
+    ],
+    "Reg_Status": [
+      "Unregistered",
+      "RegisteredSocialWorker",
+      "OtherRegistered"
+    ],
+    "exp_category": [
+      "0",
+      "<2",
+      "2-5",
+      "5-10",
+      ">10"
+    ],
+    "Employment type": [
+      "Permanent",
+      "Contract",
+      "FixedTerm",
+      "Casual"
+    ],
+    "Active_status": [
+      "waitlist",
+      "active",
+      "exited",
+      "nonenrolled"
+    ],
+    "enrol_plan": [
+      "yes",
+      "no"
+    ],
+    "indicator": [
+      "indicator1",
+      "indicator2",
+      "indicator3",
+      "indicator4",
+      "indicator5",
+      "indicator6",
+      "indicator7",
+      "indicator8",
+      "indicator9",
+      "indicator10",
+      "indicator11",
+      "indicator12",
+      "indicator13",
+      "indicator14"
+    ],
+    "score": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "service type": [
+      "physicalHealth",
+      "mentalHealth",
+      "personalWhānauSafety",
+      "financialResilience",
+      "employment",
+      "educationSkills",
+      "basicNecessities",
+      "housing",
+      "culturalWellbeing",
+      "communityParticipation",
+      "familyFunctioning",
+      "ageAppropriateDev"
+    ],
+    "provider type": [
+      "Internal",
+      "Government",
+      "Other"
+    ],
+    "service delivery modality": [
+      "online",
+      "inPersonFixed",
+      "inPersonMobile"
+    ],
+    "month": [
+      "jan",
+      "feb",
+      "mar",
+      "apr",
+      "may",
+      "jun",
+      "jul",
+      "aug",
+      "sep",
+      "oct",
+      "nov",
+      "dec"
+    ],
+    "Initiative Name": [
+      "Travel",
+      "Health and Education",
+      "Household Living costs",
+      "Capital Assets and Goods",
+      "Community",
+      "Other"
+    ],
+    "eligibility level": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "qualification level": [
+      "none",
+      "level 1-4",
+      "level 5-6",
+      "level 7",
+      "level 8",
+      "level 9",
+      "level 10"
+    ],
+    "salary scale": [
+      "step1",
+      "step2",
+      "step3",
+      "step4",
+      "step5",
+      "step6",
+      "step7",
+      "step8",
+      "step9",
+      "step10",
+      "step11",
+      "step12",
+      "step13"
+    ],
+    "status_reason_exited": [
+      "unreachable",
+      "completed",
+      "moved away",
+      "withdrawn"
+    ],
+    "status_reason_non-enrolled": [
+      "declined by whānau",
+      "unreachable",
+      "moved away",
+      "privacy concerns",
+      "declined by service provider"
+    ]
+  }
+}
