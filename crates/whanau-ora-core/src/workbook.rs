@@ -1,7 +1,7 @@
 //! Minimal, dependency-free XLSX package: inline text cells, never formulas or macros.
 //! ZIP uses stored entries and CRC32. All paths are fixed by the exporter, never supplied by users.
-use crate::reporting::{self, ReportRow};
 use crate::Result;
+use crate::reporting::{self, ReportRow};
 
 fn xml(s: &str) -> String {
     s.replace('&', "&amp;")

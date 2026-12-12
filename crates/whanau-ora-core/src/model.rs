@@ -290,9 +290,7 @@ impl Case {
         self.can_read(actor)?;
         actor.require("whanau.write")?;
         if !self.has_role(actor, &["navigator"]) {
-            return Err(Error::Forbidden(
-                "case navigator access required".into(),
-            ));
+            return Err(Error::Forbidden("case navigator access required".into()));
         }
         Ok(())
     }
@@ -312,11 +310,7 @@ impl Case {
         self.members.push(member);
         Ok(())
     }
-    pub fn apply(
-        &mut self,
-        actor: &Actor,
-        command: Command,
-    ) -> Result<Vec<(String, String)>> {
+    pub fn apply(&mut self, actor: &Actor, command: Command) -> Result<Vec<(String, String)>> {
         self.can_read(actor)?;
         if !self.members.iter().any(|m| m.active)
             && matches!(
@@ -752,9 +746,7 @@ impl Case {
             } => {
                 actor.require("whanau.finance")?;
                 if !self.has_role(actor, &["finance"]) {
-                    return Err(Error::Forbidden(
-                        "case finance access required".into(),
-                    ));
+                    return Err(Error::Forbidden("case finance access required".into()));
                 }
                 money(amount_cents)?;
                 date(&d)?;

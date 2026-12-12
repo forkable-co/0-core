@@ -1,6 +1,6 @@
 //! Strict allowlisted output: the model cannot enrol, score assessments, approve or pay.
-use crate::{Case, invalid, money, text};
 use crate::Result;
+use crate::{Case, invalid, money, text};
 use serde::{Deserialize, Serialize};
 use uuid::Uuid;
 

@@ -1,0 +1,22 @@
+[package]
+name = "identifiers"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Validation for health-sector identifiers: NZ NHI (National Health Index, HISO 10046 mod-23, old + new formats), AU IHI, and CSC/HUHC card check digits. Pure, dependency-light."
+readme = "README.md"
+keywords = ["health", "nhi", "identifiers", "validation"]
+categories = ["data-structures"]
+
+[dependencies]
+serde = { workspace = true }
+
+[dev-dependencies]
+proptest = "1.6.0"
+
+[lints]
+workspace = true
