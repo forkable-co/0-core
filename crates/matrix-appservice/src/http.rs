@@ -3,7 +3,7 @@
 //! Per the Matrix application-service API the homeserver:
 //! - **pushes transactions** of events we're interested in (`PUT …/transactions/{txnId}`),
 //! - **queries room aliases** we might own (`GET …/rooms/{roomAlias}`) — this is where a duty-role
-//!   alias like `#on-call-gp:…` is resolved lazily to whoever is on now, and
+//!   alias like `#on-call:…` is resolved lazily to whoever is on now, and
 //! - **queries users** in our namespace (`GET …/users/{userId}`).
 //!
 //! Every call carries the `hs_token` (modern: `Authorization: Bearer`, legacy: `?access_token=`); we
@@ -199,7 +199,7 @@ mod tests {
                 virtual_user_prefix: "app_".into(),
             }),
             resolver: Arc::new(
-                StaticRoleResolver::default().with("on-call-gp", &["@drwho:example.org"]),
+                StaticRoleResolver::default().with("on-call", &["@drwho:example.org"]),
             ),
             seen: Dedup::new(),
             sink: None,
@@ -257,7 +257,7 @@ mod tests {
     #[tokio::test]
     async fn room_alias_resolves_when_someone_is_on() {
         let req =
-            Request::get("/_matrix/app/v1/rooms/%23on-call-gp:example.org?access_token=hs-secret")
+            Request::get("/_matrix/app/v1/rooms/%23on-call:example.org?access_token=hs-secret")
                 .body(Body::empty())
                 .unwrap();
         assert_eq!(status_of(req).await, StatusCode::OK);

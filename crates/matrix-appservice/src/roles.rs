@@ -1,8 +1,8 @@
-//! Role addressing — "message the on-call GP", resolved to whoever holds the role *now*.
+//! Role addressing — "message whoever is on call", resolved to whoever holds the role *now*.
 //!
-//! A duty role (on-call GP, triage nurse, duty pharmacist) is owned by *whoever is assigned now*, not
+//! A duty role (on-call, duty officer, standby lead) is owned by *whoever is assigned now*, not
 //! a fixed person. In Matrix terms each role is a **room alias** this appservice owns, e.g.
-//! `#on-call-gp:example.org`. When a client resolves or messages that alias, the appservice resolves
+//! `#on-call:example.org`. When a client resolves or messages that alias, the appservice resolves
 //! it — at that moment — to the current holder(s) and stamps the resolved identity onto the delivery.
 //!
 //! This module defines the port ([`RoleAliasResolver`]) and a static test double. The real
@@ -13,7 +13,7 @@ use std::collections::BTreeMap;
 
 /// A duty role, named by the localpart of its room alias (the bit before the `:server`).
 ///
-/// e.g. the alias `#on-call-gp:example.org` has role key `on-call-gp`.
+/// e.g. the alias `#on-call:example.org` has role key `on-call`.
 #[derive(Clone, Debug, PartialEq, Eq, PartialOrd, Ord, Hash)]
 pub struct RoleKey(pub String);
 
@@ -85,17 +85,17 @@ mod tests {
 
     #[test]
     fn alias_round_trips_through_role_key() {
-        let key = RoleKey::from_alias("#on-call-gp:example.org", "example.org").unwrap();
-        assert_eq!(key, RoleKey("on-call-gp".to_owned()));
-        assert_eq!(key.to_alias("example.org"), "#on-call-gp:example.org");
+        let key = RoleKey::from_alias("#on-call:example.org", "example.org").unwrap();
+        assert_eq!(key, RoleKey("on-call".to_owned()));
+        assert_eq!(key.to_alias("example.org"), "#on-call:example.org");
     }
 
     #[test]
     fn rejects_foreign_or_malformed_aliases() {
         // Wrong server — not ours.
-        assert!(RoleKey::from_alias("#on-call-gp:other.nz", "example.org").is_none());
+        assert!(RoleKey::from_alias("#on-call:other.nz", "example.org").is_none());
         // Not an alias.
-        assert!(RoleKey::from_alias("on-call-gp", "example.org").is_none());
+        assert!(RoleKey::from_alias("on-call", "example.org").is_none());
         // Empty localpart.
         assert!(RoleKey::from_alias("#:example.org", "example.org").is_none());
     }
@@ -103,21 +103,18 @@ mod tests {
     #[tokio::test]
     async fn static_resolver_returns_current_holders() {
         let resolver = StaticRoleResolver::default()
-            .with("on-call-gp", &["@drwho:example.org"])
-            .with(
-                "triage-nurse",
-                &["@nurse1:example.org", "@nurse2:example.org"],
-            );
+            .with("on-call", &["@drwho:example.org"])
+            .with("duty-officer", &["@alice:example.org", "@bob:example.org"]);
 
         assert_eq!(
             resolver
-                .current_holders(&RoleKey("on-call-gp".to_owned()))
+                .current_holders(&RoleKey("on-call".to_owned()))
                 .await,
             vec![UserId("@drwho:example.org".to_owned())]
         );
         assert_eq!(
             resolver
-                .current_holders(&RoleKey("triage-nurse".to_owned()))
+                .current_holders(&RoleKey("duty-officer".to_owned()))
                 .await
                 .len(),
             2
@@ -125,7 +122,7 @@ mod tests {
         // Nobody rostered for an unknown role.
         assert!(
             resolver
-                .current_holders(&RoleKey("duty-pharmacist".to_owned()))
+                .current_holders(&RoleKey("standby-lead".to_owned()))
                 .await
                 .is_empty()
         );
