@@ -1,8 +1,8 @@
 # 0-core
 
 Shared **backend substrate** (Rust crates) for the 0 suite — the backend sibling of
-[`0-ui`](https://github.com/forkable-co/0-ui). Apps in the suite (care0, plan0, …) import these
-crates by version instead of re-implementing the same capabilities and rules.
+[`0-ui`](https://github.com/forkable-co/0-ui). Apps in the suite import these crates by version
+instead of re-implementing the same capabilities and rules.
 
 The suite spans health and social services, where different people use different apps but must honour
 the **same** rules. 0-core is where those rules and shared capabilities live once, authoritatively,
@@ -23,7 +23,7 @@ HTTP composition, or branding. Those live in **adapter crates inside each app re
 the cores here and implement their ports.
 
 ```
-app repo (care0, plan0)   composition root + app glue (routes, branding, event payloads)
+consuming app repo         composition root + app glue (routes, branding, event payloads)
         │  depends on
 adapter crates (app repo)  persistence · tenancy · kernel wiring · port impls
         │  depends on

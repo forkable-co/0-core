@@ -23,7 +23,7 @@
 //!
 //! **App-specific behaviour is injected, never baked in.** Which events to act on and how to file
 //! them is a [`http::EventSink`] the app supplies; how a duty role maps to current holders is a
-//! [`roles::RoleAliasResolver`] the app supplies. Custom event payloads, clinical/record filing,
+//! [`roles::RoleAliasResolver`] the app supplies. Custom event payloads, record filing,
 //! identity schemes, persistence and tenancy all live in the consuming app, so this crate stays a
 //! pure, platform-free substrate.
 //!

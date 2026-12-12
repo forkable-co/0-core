@@ -120,7 +120,7 @@ impl Registration {
                         r"@[0-9a-f]{{8}}-[0-9a-f]{{4}}-[0-9a-f]{{4}}-[0-9a-f]{{4}}-[0-9a-f]{{12}}:{server}"
                     )),
                 ],
-                // Non-exclusive: the appservice resolves virtual duty-role aliases (#on-call-gp …) that
+                // Non-exclusive: the appservice resolves virtual duty-role aliases (#on-call …) that
                 // have no real room, but users must still be able to create their own aliased rooms — an
                 // EXCLUSIVE #.* namespace reserves every alias and blocks room creation (M_EXCLUSIVE).
                 aliases: vec![Namespace::shared(format!(r"#.*:{server}"))],

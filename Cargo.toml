@@ -1,6 +1,6 @@
 # 0-core — shared backend substrate (Rust crates) for the 0 suite.
 #
-# Everything here is the PUBLISHABLE, platform-free layer that apps (care0, plan0, …) import by
+# Everything here is the PUBLISHABLE, platform-free layer that apps in the suite import by
 # version. Crates must stay free of persistence, tenancy and any app's platform kernel — those belong
 # in app-side adapter crates (see README: the core/adapter split, enforced by
 # scripts/check-core-boundary.sh in CI).
@@ -24,8 +24,8 @@ publish = true
 repository = "https://github.com/forkable-co/0-core"
 authors = ["forkable-co"]
 
-# Shared dependency versions — one source of truth, pinned to exact, long-published releases (matching
-# the care-platform pins so a consuming app resolves a single version).
+# Shared dependency versions — one source of truth, pinned to exact, long-published releases, so a
+# consuming app resolves a single version.
 [workspace.dependencies]
 tokio = { version = "1.43.0", features = ["full"] }
 axum = "0.8.1"
