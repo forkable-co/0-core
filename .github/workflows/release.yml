@@ -1,0 +1,23 @@
+# Publish crates to crates.io on a version tag.
+#
+# Scaffolded, not yet wired to run: publishing is irreversible, so the first real publish is a
+# deliberate act. It requires:
+#   1. a `CARGO_REGISTRY_TOKEN` repo secret (a crates.io API token), and
+#   2. each crate name being available on crates.io (verify before the first tag).
+# Without the secret, `cargo publish` fails safely. Trigger by pushing a tag like `v0.1.0`.
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      # Publish in dependency order. Add a line per crate as the workspace grows.
+      - run: cargo publish -p matrix-appservice
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}

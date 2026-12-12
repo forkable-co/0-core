@@ -1,0 +1,37 @@
+[package]
+name = "matrix-appservice"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Reusable Matrix application-service substrate: account provisioning, org-custodied cross-signing + key backup, the application-service HTTP surface, and role-alias resolution via a port. App-specific chat behaviour is injected through trait ports, so the crate stays free of any app's domain, persistence or tenancy."
+readme = "README.md"
+keywords = ["matrix", "appservice", "messaging", "e2ee"]
+categories = ["api-bindings", "web-programming"]
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+async-trait = { workspace = true }
+tracing = { workspace = true }
+# The appservice is an HTTP service the homeserver pushes transactions to.
+axum = { workspace = true }
+tokio = { workspace = true }
+# Outbound client: provision users, mint sessions, download media.
+reqwest = { workspace = true }
+# Server-side cross-signing + key-backup bootstrap (crosssigning.rs).
+ed25519-dalek = { workspace = true }
+base64 = { workspace = true }
+getrandom = { workspace = true }
+x25519-dalek = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }
+tower = { workspace = true }
+
+[lints]
+workspace = true
