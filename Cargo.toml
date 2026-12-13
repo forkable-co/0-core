@@ -30,6 +30,8 @@ members = [
     "crates/subsidy",
     # Pure NZePS e-prescribing core: SCID, CDA R2, payload-codec seam, lifecycle state machine.
     "crates/eps-core",
+    # Pure triage / allocation-list prioritisation: deterministic practice-rules engine under a floor.
+    "crates/triage-core",
 ]
 
 # Shared package metadata — inherited by every crate via `<field>.workspace = true`. Unlike an app
