@@ -22,6 +22,8 @@ members = [
     "crates/identifiers",
     # FHIR R4 wire-format structs (boundary-only serde). Pure.
     "crates/fhir",
+    # Pure HL7v2.x tokenizer + ORU^R01 lab-result projection (boundary parser). Zero dependencies.
+    "crates/hl7",
 ]
 
 # Shared package metadata — inherited by every crate via `<field>.workspace = true`. Unlike an app

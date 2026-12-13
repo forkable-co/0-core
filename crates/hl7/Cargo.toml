@@ -1,0 +1,21 @@
+[package]
+name = "hl7"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure, dependency-free HL7v2.x tokenizer + typed ORU^R01 lab-result projection. Boundary parser for inbound clinical messages; no persistence, transport or platform."
+readme = "README.md"
+keywords = ["health", "hl7", "hl7v2", "oru", "parser"]
+categories = ["parser-implementations"]
+
+# Deliberately dependency-free: the parser is small enough to own, and a zero-dep crate keeps the
+# cargo-deny / cargo-audit surface clean. Timestamps stay as raw HL7 strings here; an app-side gateway
+# maps them to its own time type.
+[dependencies]
+
+[lints]
+workspace = true
