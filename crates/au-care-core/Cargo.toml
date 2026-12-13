@@ -1,0 +1,23 @@
+[package]
+name = "au-care-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure Australian NDIS & Aged Care (Support at Home, CHSP) domain: client/plan/budget model, real-time AUD budget maths, explainable shift rostering, and workforce-compliance rules. No persistence, tenancy or kernel — apps add a storage adapter."
+
+[dependencies]
+hex = { workspace = true }
+identifiers = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+thiserror = { workspace = true }
+time = { workspace = true }
+uuid = { workspace = true }
+
+[lints]
+workspace = true

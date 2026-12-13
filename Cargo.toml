@@ -38,6 +38,9 @@ members = [
     "crates/billing-core",
     # Pure appointment-scheduling core: slot computation, roster-rule expansion, wall-clock/UTC.
     "crates/scheduling-core",
+    # Pure Australian NDIS & Aged Care domain: client/plan/budget model, AUD budget maths,
+    # explainable rostering, workforce compliance. AU counterpart to the NZ cores.
+    "crates/au-care-core",
     # Secure peer-to-peer messaging substrate (platform-free). The pure layers — envelope/ids/status
     # (msg-core), E2E sealing over p2panda-encryption (msg-seal), signed identity directory
     # (msg-directory) — plus the iroh QUIC transport (msg-net), the send/receive facade (msg-client)
@@ -98,6 +101,7 @@ terminology-core = { path = "crates/terminology-core", version = "0.1.0" }
 consent-core = { path = "crates/consent-core", version = "0.1.0" }
 identifiers = { path = "crates/identifiers", version = "0.1.0" }
 fhir = { path = "crates/fhir", version = "0.1.0" }
+au-care-core = { path = "crates/au-care-core", version = "0.1.0" }
 # Secure peer-to-peer messaging substrate (pure layers + iroh transport + migration-gateway skeleton).
 msg-core = { path = "crates/msg-core", version = "0.1.0" }
 msg-seal = { path = "crates/msg-seal", version = "0.1.0" }
