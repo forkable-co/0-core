@@ -24,6 +24,8 @@ members = [
     "crates/fhir",
     # Pure HL7v2.x tokenizer + ORU^R01 lab-result projection (boundary parser). Zero dependencies.
     "crates/hl7",
+    # Pure prescribing-safety decision engine (block/warn/suppress/order). No I/O; serde only.
+    "crates/clinical-safety",
 ]
 
 # Shared package metadata — inherited by every crate via `<field>.workspace = true`. Unlike an app
