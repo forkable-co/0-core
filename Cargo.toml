@@ -12,6 +12,9 @@ members = [
     "crates/matrix-appservice",
     # Pure Whānau Ora planning domain (persistence-free; apps add a storage adapter).
     "crates/whanau-ora-core",
+    # Pure clinical-terminology domain: code systems, value-set bindings, FHIR terminology-response
+    # parsing and offline concept extraction (transport-free; apps add an HTTP adapter).
+    "crates/terminology-core",
     # Health-sector identifier validation (NHI/IHI/card check digits). Pure.
     "crates/identifiers",
     # FHIR R4 wire-format structs (boundary-only serde). Pure.
@@ -52,6 +55,7 @@ x25519-dalek = { version = "2.0.1", features = ["static_secrets"] }
 # First-party crates, referenced by path for in-repo builds and by version for publishing.
 matrix-appservice = { path = "crates/matrix-appservice", version = "0.1.0" }
 whanau-ora-core = { path = "crates/whanau-ora-core", version = "0.1.0" }
+terminology-core = { path = "crates/terminology-core", version = "0.1.0" }
 identifiers = { path = "crates/identifiers", version = "0.1.0" }
 fhir = { path = "crates/fhir", version = "0.1.0" }
 

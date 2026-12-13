@@ -1,0 +1,20 @@
+[package]
+name = "terminology-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure clinical-terminology domain: the code-system / value-set vocabulary (SNOMED CT, LOINC, NZULM, READ v2), FHIR R4 terminology-operation response parsing ($expand/$lookup/$translate/$validate-code), and offline lay-language concept extraction. Persistence-free and transport-free — bring your own HTTP adapter."
+readme = "README.md"
+keywords = ["fhir", "snomed", "loinc", "terminology", "health"]
+categories = ["data-structures", "parser-implementations"]
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true
