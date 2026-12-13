@@ -15,6 +15,9 @@ members = [
     # Pure clinical-terminology domain: code systems, value-set bindings, FHIR terminology-response
     # parsing and offline concept extraction (transport-free; apps add an HTTP adapter).
     "crates/terminology-core",
+    # Pure consent-ledger domain: the grant taxonomy and scope grammar, the hash-chain + Ed25519
+    # tamper-evidence crypto, and the authorization/verify rules (persistence-free; apps add storage).
+    "crates/consent-core",
     # Health-sector identifier validation (NHI/IHI/card check digits). Pure.
     "crates/identifiers",
     # FHIR R4 wire-format structs (boundary-only serde). Pure.
@@ -48,6 +51,8 @@ async-trait = "0.1.85"
 tracing = "0.1.41"
 reqwest = { version = "0.12.9", default-features = false, features = ["json", "rustls-tls"] }
 ed25519-dalek = "2.1.1"
+sha2 = "0.10.8"
+hex = "0.4.3"
 base64 = "0.22.1"
 getrandom = "0.2.17"
 x25519-dalek = { version = "2.0.1", features = ["static_secrets"] }
@@ -56,6 +61,7 @@ x25519-dalek = { version = "2.0.1", features = ["static_secrets"] }
 matrix-appservice = { path = "crates/matrix-appservice", version = "0.1.0" }
 whanau-ora-core = { path = "crates/whanau-ora-core", version = "0.1.0" }
 terminology-core = { path = "crates/terminology-core", version = "0.1.0" }
+consent-core = { path = "crates/consent-core", version = "0.1.0" }
 identifiers = { path = "crates/identifiers", version = "0.1.0" }
 fhir = { path = "crates/fhir", version = "0.1.0" }
 

@@ -1,0 +1,24 @@
+[package]
+name = "consent-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure consent-ledger domain: the grant taxonomy and data-kind scope grammar, the append-only hash-chain + Ed25519 tamper-evidence crypto, and the authorization/verify rules. Persistence-free and platform-free — bring your own storage adapter and key source."
+readme = "README.md"
+keywords = ["consent", "authorization", "ledger", "health", "ed25519"]
+categories = ["data-structures", "cryptography"]
+
+[dependencies]
+serde = { workspace = true }
+time = { workspace = true }
+uuid = { workspace = true }
+ed25519-dalek = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+
+[lints]
+workspace = true
