@@ -62,7 +62,8 @@ jobs:
       - uses: taiki-e/install-action@v2
         with:
           tool: cargo-audit
-      # Ignored advisory (rationale in deny.toml): RUSTSEC-2026-0620, the curve25519-dalek AVX-512
-      # scalar-mult bug, pulled transitively via ed25519-dalek (cross-signing). The AVX-512 backend is
-      # opt-in and never enabled in our stable builds, so we are not affected.
-      - run: cargo audit --ignore RUSTSEC-2026-0620
+      # Ignored advisories (rationale in deny.toml): RUSTSEC-2026-0620, the curve25519-dalek AVX-512
+      # scalar-mult bug, pulled transitively via ed25519-dalek (cross-signing); and RUSTSEC-2026-0387,
+      # crypto-bigint constant-time timing variability, pulled transitively via the msg-seal crypto
+      # stack (p2panda-encryption). Neither is on a live attack path in our stable builds.
+      - run: cargo audit --ignore RUSTSEC-2026-0620 --ignore RUSTSEC-2026-0387

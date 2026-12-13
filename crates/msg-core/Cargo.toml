@@ -1,0 +1,18 @@
+[package]
+name = "msg-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure core: the message envelope, content-addressed ids, the sealed-segment type, and the delivery-status machine. No networking, no crypto backend — those are msg-net and msg-seal."
+
+[dependencies]
+serde = { workspace = true }
+thiserror = { workspace = true }
+sha2 = { workspace = true }
+
+[lints]
+workspace = true
