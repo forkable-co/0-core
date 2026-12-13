@@ -1,0 +1,21 @@
+[package]
+name = "scheduling-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure appointment-scheduling core: free-slot computation over availability windows + busy intervals, roster-rule expansion, and wall-clock/UTC conversion. No persistence or kernel."
+readme = "README.md"
+keywords = ["scheduling", "appointments", "slots", "roster", "health"]
+categories = ["algorithms", "date-and-time"]
+
+[dependencies]
+serde = { workspace = true }
+time = { workspace = true }
+uuid = { workspace = true }
+
+[lints]
+workspace = true

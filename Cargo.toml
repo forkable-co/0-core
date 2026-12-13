@@ -36,6 +36,8 @@ members = [
     "crates/proactive-core",
     # Pure money / GST domain for billing: exact-decimal amounts + date-driven GST + transaction model.
     "crates/billing-core",
+    # Pure appointment-scheduling core: slot computation, roster-rule expansion, wall-clock/UTC.
+    "crates/scheduling-core",
 ]
 
 # Shared package metadata — inherited by every crate via `<field>.workspace = true`. Unlike an app
