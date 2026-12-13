@@ -26,6 +26,8 @@ members = [
     "crates/hl7",
     # Pure prescribing-safety decision engine (block/warn/suppress/order). No I/O; serde only.
     "crates/clinical-safety",
+    # Pure Subsidy/GMS/Capitation funding-category resolution. No I/O; thresholds injected.
+    "crates/subsidy",
 ]
 
 # Shared package metadata — inherited by every crate via `<field>.workspace = true`. Unlike an app
