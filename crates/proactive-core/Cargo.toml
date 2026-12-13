@@ -1,0 +1,21 @@
+[package]
+name = "proactive-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure proactive-care domain: a deterministic recall / care-gap rules engine over caller-supplied patient facts and an as-of date. No persistence, kernel or clock."
+readme = "README.md"
+keywords = ["health", "recall", "care-gap", "proactive", "rules-engine"]
+categories = ["algorithms"]
+
+[dependencies]
+serde = { workspace = true }
+time = { workspace = true }
+uuid = { workspace = true }
+
+[lints]
+workspace = true

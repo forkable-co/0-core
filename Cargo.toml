@@ -32,6 +32,8 @@ members = [
     "crates/eps-core",
     # Pure triage / allocation-list prioritisation: deterministic practice-rules engine under a floor.
     "crates/triage-core",
+    # Pure proactive-care domain: deterministic recall / care-gap rules engine over patient facts.
+    "crates/proactive-core",
 ]
 
 # Shared package metadata — inherited by every crate via `<field>.workspace = true`. Unlike an app
