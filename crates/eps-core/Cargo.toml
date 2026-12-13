@@ -1,0 +1,22 @@
+[package]
+name = "eps-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure NZePS e-prescribing core: SCID token generation, CDA R2 document + NZePS/HIE envelope, a payload codec seam, and the typed script/item lifecycle state machine. No network, DB or platform."
+readme = "README.md"
+keywords = ["health", "eprescribing", "nzeps", "cda", "prescription"]
+categories = ["algorithms"]
+
+[dependencies]
+serde = { workspace = true }
+time = { workspace = true }
+uuid = { workspace = true }
+thiserror = { workspace = true }
+
+[lints]
+workspace = true

@@ -350,6 +350,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "eps-core"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "thiserror",
+ "time",
+ "uuid",
+]
+
+[[package]]
 name = "equivalent"
 version = "1.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"

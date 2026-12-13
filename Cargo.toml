@@ -28,6 +28,8 @@ members = [
     "crates/clinical-safety",
     # Pure Subsidy/GMS/Capitation funding-category resolution. No I/O; thresholds injected.
     "crates/subsidy",
+    # Pure NZePS e-prescribing core: SCID, CDA R2, payload-codec seam, lifecycle state machine.
+    "crates/eps-core",
 ]
 
 # Shared package metadata — inherited by every crate via `<field>.workspace = true`. Unlike an app
