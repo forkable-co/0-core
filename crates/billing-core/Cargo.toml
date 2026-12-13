@@ -1,0 +1,25 @@
+[package]
+name = "billing-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure money / GST domain for primary-care billing: exact-decimal amounts, date-driven GST (derived, not stored), and the invoice/payment/allocation transaction model. No persistence or kernel."
+readme = "README.md"
+keywords = ["billing", "money", "gst", "decimal", "health"]
+categories = ["finance"]
+
+[dependencies]
+serde = { workspace = true }
+uuid = { workspace = true }
+time = { workspace = true }
+rust_decimal = { workspace = true }
+
+[dev-dependencies]
+rust_decimal_macros = { workspace = true }
+
+[lints]
+workspace = true

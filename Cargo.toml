@@ -34,6 +34,8 @@ members = [
     "crates/triage-core",
     # Pure proactive-care domain: deterministic recall / care-gap rules engine over patient facts.
     "crates/proactive-core",
+    # Pure money / GST domain for billing: exact-decimal amounts + date-driven GST + transaction model.
+    "crates/billing-core",
 ]
 
 # Shared package metadata — inherited by every crate via `<field>.workspace = true`. Unlike an app
@@ -52,6 +54,8 @@ authors = ["forkable-co"]
 # consuming app resolves a single version.
 [workspace.dependencies]
 tokio = { version = "1.43.0", features = ["full"] }
+rust_decimal = { version = "1.36.0", features = ["serde-str"] }
+rust_decimal_macros = "1.36.0"
 axum = "0.8.1"
 tower = "0.5.2"
 serde = { version = "1.0.217", features = ["derive"] }
