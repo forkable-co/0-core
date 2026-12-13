@@ -1,0 +1,23 @@
+[package]
+name = "msg-bridge"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "HealthLink<->msg migration gateway (skeleton): a gateway peer that speaks the legacy SOAP/file-drop broker on one side and the msg P2P network on the other, for cutover. Legacy side is reference-only (docs/design.md §8 #3, healthlink-reference.md)."
+
+[[bin]]
+name = "msg-bridge"
+path = "src/main.rs"
+
+[dependencies]
+msg-core = { workspace = true }
+msg-client = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+
+[lints]
+workspace = true

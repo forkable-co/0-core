@@ -10,6 +10,11 @@ ignore = [
     # (RUSTSEC-2026-0620). Transitive via ed25519-dalek (cross-signing). Our stable builds use the
     # default backend and never enable AVX-512, so we are not affected; no 4.x fix exists yet.
     "RUSTSEC-2026-0620",
+    # crypto-bigint — timing variability in operations intended to be constant-time
+    # (RUSTSEC-2026-0387). Transitive via the msg-seal crypto stack
+    # (p2panda-encryption -> hpke-rs -> k256/p256/p384 -> crypto-bigint 0.5.x). No 0.5.x fix is
+    # published; the secure-messaging transport is not yet on a live timing-attack path.
+    "RUSTSEC-2026-0387",
 ]
 
 [bans]

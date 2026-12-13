@@ -1,0 +1,19 @@
+[package]
+name = "msg-directory"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Identity binding: HPI-anchored signed directory records, a local resolver, key-rotation-chain following, and pin-on-first-use. A trust source, NOT on the delivery path (docs/design.md §3). Pure — no networking."
+
+[dependencies]
+msg-core = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+ed25519-dalek = { workspace = true }
+
+[lints]
+workspace = true
