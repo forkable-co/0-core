@@ -1,0 +1,20 @@
+[package]
+name = "subsidy"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure Subsidy/GMS/Capitation funding-category resolution for primary care. No I/O, no clock; statutory thresholds are injected as reference data, never baked in."
+readme = "README.md"
+keywords = ["health", "subsidy", "gms", "capitation", "funding"]
+categories = ["algorithms"]
+
+[dependencies]
+serde = { workspace = true }
+time = { workspace = true }
+
+[lints]
+workspace = true
