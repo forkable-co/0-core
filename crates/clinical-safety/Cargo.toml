@@ -1,0 +1,22 @@
+[package]
+name = "clinical-safety"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure prescribing-safety decision engine: drug interaction/allergy screening with the Severity-3 hard block, restricted-drug and pregnancy rules. No I/O or clock; the caller supplies candidate warnings and patient context."
+readme = "README.md"
+keywords = ["health", "prescribing", "safety", "drug-interaction", "clinical"]
+categories = ["algorithms"]
+
+[dependencies]
+serde = { workspace = true }
+
+[dev-dependencies]
+proptest = "1.6.0"
+
+[lints]
+workspace = true
